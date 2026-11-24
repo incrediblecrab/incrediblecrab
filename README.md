@@ -21,7 +21,7 @@ I turn economics, statistics, and data into AI infrastructure decisions, from GP
 ## Sites and Software
 
 - 📚 **[Applied Studies and Observations](https://appliedso.com)** - An encyclopedia for the knowing ones
-- 🪐 **[eli5.work](https://eli5.work/)** - Copy-ready prompt blocks for implementation, writing, and research
+- 🪐 **[spookylab.ai](https://spookylab.ai/)** - Copy-ready prompt blocks for implementation, writing, and research
 - 🧩 **[VS Code Extensions](https://marketplace.visualstudio.com/publishers/maxs-lab-of-things)** - Published under Max's Lab of Things, mostly for files, snippets, and prompts
 - 📦 **[NPM Packages](https://www.npmjs.com/~incrediblecrab)** - Published packages, from CLI tooling to accessibility checks
 
